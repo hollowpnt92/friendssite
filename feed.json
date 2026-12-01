@@ -2,16 +2,16 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "TestSite",
     "description": "",
-    "home_page_url": "https://friendssite.dclcloud.com",
-    "feed_url": "https://friendssite.dclcloud.com/feed.json",
+    "home_page_url": "https://icy-flower-01da3a10f.8.azurestaticapps.net",
+    "feed_url": "https://icy-flower-01da3a10f.8.azurestaticapps.net/feed.json",
     "user_comment": "",
     "author": {
         "name": "Larry"
     },
     "items": [
         {
-            "id": "https://friendssite.dclcloud.com/testsite/",
-            "url": "https://friendssite.dclcloud.com/testsite/",
+            "id": "https://icy-flower-01da3a10f.8.azurestaticapps.net/testsite/",
+            "url": "https://icy-flower-01da3a10f.8.azurestaticapps.net/testsite/",
             "title": "TestSite",
             "author": {
                 "name": "Larry"
