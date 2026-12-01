@@ -13,13 +13,15 @@
             "id": "https://hollowpnt92.github.io/friendssite/testsite/",
             "url": "https://hollowpnt92.github.io/friendssite/testsite/",
             "title": "TestSite1",
+            "summary": "fljghsfl",
+            "content_html": "<p>fljghsfl</p>",
             "author": {
                 "name": "Larry"
             },
             "tags": [
             ],
             "date_published": "2026-12-01T14:38:00-05:00",
-            "date_modified": "2026-12-01T16:15:23-05:00"
+            "date_modified": "2026-12-01T16:18:02-05:00"
         }
     ]
 }
