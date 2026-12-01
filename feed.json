@@ -1,0 +1,25 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "TestSite",
+    "description": "",
+    "home_page_url": "https://friendssite.dclcloud.com",
+    "feed_url": "https://friendssite.dclcloud.com/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Larry"
+    },
+    "items": [
+        {
+            "id": "https://friendssite.dclcloud.com/testsite/",
+            "url": "https://friendssite.dclcloud.com/testsite/",
+            "title": "TestSite",
+            "author": {
+                "name": "Larry"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-01T14:38:00-05:00",
+            "date_modified": "2026-12-01T14:38:00-05:00"
+        }
+    ]
+}
