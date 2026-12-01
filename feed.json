@@ -2,16 +2,16 @@
     "version": "https://jsonfeed.org/version/1",
     "title": "TestSite",
     "description": "",
-    "home_page_url": "https://icy-flower-01da3a10f.8.azurestaticapps.net",
-    "feed_url": "https://icy-flower-01da3a10f.8.azurestaticapps.net/feed.json",
+    "home_page_url": "https://hollowpnt92.github.io/friendssite",
+    "feed_url": "https://hollowpnt92.github.io/friendssite/feed.json",
     "user_comment": "",
     "author": {
         "name": "Larry"
     },
     "items": [
         {
-            "id": "https://icy-flower-01da3a10f.8.azurestaticapps.net/testsite/",
-            "url": "https://icy-flower-01da3a10f.8.azurestaticapps.net/testsite/",
+            "id": "https://hollowpnt92.github.io/friendssite/testsite/",
+            "url": "https://hollowpnt92.github.io/friendssite/testsite/",
             "title": "TestSite",
             "author": {
                 "name": "Larry"

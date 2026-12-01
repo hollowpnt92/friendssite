@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
     <title>TestSite</title>
-    <link href="https://icy-flower-01da3a10f.8.azurestaticapps.net/feed.xml" rel="self" />
-    <link href="https://icy-flower-01da3a10f.8.azurestaticapps.net" />
+    <link href="https://hollowpnt92.github.io/friendssite/feed.xml" rel="self" />
+    <link href="https://hollowpnt92.github.io/friendssite" />
     <updated>2026-12-01T14:38:00-05:00</updated>
     <author>
         <name>Larry</name>
     </author>
-    <id>https://icy-flower-01da3a10f.8.azurestaticapps.net</id>
+    <id>https://hollowpnt92.github.io/friendssite</id>
 
     <entry>
         <title>TestSite</title>
         <author>
             <name>Larry</name>
         </author>
-        <link href="https://icy-flower-01da3a10f.8.azurestaticapps.net/testsite/"/>
-        <id>https://icy-flower-01da3a10f.8.azurestaticapps.net/testsite/</id>
+        <link href="https://hollowpnt92.github.io/friendssite/testsite/"/>
+        <id>https://hollowpnt92.github.io/friendssite/testsite/</id>
 
         <updated>2026-12-01T14:38:00-05:00</updated>
             <summary></summary>
